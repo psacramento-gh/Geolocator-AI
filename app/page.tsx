@@ -348,7 +348,7 @@ export default function HomePage() {
       <footer className="border-t mt-8">
         <div className="max-w-3xl mx-auto px-4 h-12 flex items-center justify-center">
           <a
-            href="https://github.com/paulosacramento/Geolocator-Paywall"
+            href="https://github.com/psacramento-gh/Geolocator-AI"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs text-muted-foreground hover:text-foreground transition-colors flex items-center gap-1.5"
